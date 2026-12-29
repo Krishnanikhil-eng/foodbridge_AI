@@ -31,3 +31,9 @@ yarn-error.log*
 Thumbs.db
 .vscode/
 .idea/
+
+# Supabase CLI temp/local state
+supabase/.temp/
+supabase/.branches/
+supabase/.env
+

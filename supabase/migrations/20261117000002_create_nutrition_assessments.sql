@@ -51,7 +51,7 @@ create policy "Users can view own nutrition assessment"
   on public.nutrition_assessments
   for select
   using (auth.uid() = user_id);
-
+ 
 -- 2. INSERT Policy: User can insert only their own assessment
 create policy "Users can insert own nutrition assessment"
   on public.nutrition_assessments

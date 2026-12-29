@@ -243,22 +243,52 @@ export default function Home() {
               </div>
 
               {activeTab === "nutrition" ? (
-                <div className="mt-6 border-2 border-emerald-200 bg-emerald-50/40 rounded-xl p-8 text-center space-y-4">
-                  <div className="h-12 w-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-xl mx-auto shadow-sm">
-                    🥗
+                <div className="mt-6 space-y-4">
+                  <div className="border-2 border-emerald-200 bg-emerald-50/40 rounded-xl p-6 text-center space-y-3">
+                    <div className="h-10 w-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-lg mx-auto shadow-xs">
+                      🥗
+                    </div>
+                    <div>
+                      <h4 className="text-base font-bold text-slate-900">FoodBridge Nutrition Hub</h4>
+                      <p className="text-xs text-slate-600 max-w-md mx-auto mt-1">
+                        Configure your biometrics & diet goals, or select and generate your tailored daily & weekly plans.
+                      </p>
+                    </div>
+                    <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                      <Link
+                        href="/nutrition"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-emerald-300 bg-white hover:bg-emerald-50/80 text-emerald-800 text-xs font-semibold shadow-2xs transition-colors"
+                      >
+                        ⚙ Assessment Form
+                      </Link>
+                      <Link
+                        href="/diet-plan"
+                        className="inline-flex items-center gap-1.5 px-5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-xs transition-colors"
+                      >
+                        📅 Daily & Weekly Diet Plans →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              ) : activeTab === "grocery" ? (
+                <div className="mt-6 border-2 border-emerald-200 bg-emerald-50/40 rounded-xl p-6 text-center space-y-3">
+                  <div className="h-10 w-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-lg mx-auto shadow-xs">
+                    📷
                   </div>
                   <div>
-                    <h4 className="text-base font-bold text-slate-900">FoodBridge Nutrition Assessment</h4>
+                    <h4 className="text-base font-bold text-slate-900">Smart Grocery Management</h4>
                     <p className="text-xs text-slate-600 max-w-md mx-auto mt-1">
-                      Complete your multi-step health, fitness, dietary restriction, and budget profile to receive tailored recommendations.
+                      Add groceries manually or with optional barcode &amp; expiry OCR scanning, edit quantities, and track freshness.
                     </p>
                   </div>
-                  <Link
-                    href="/nutrition"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition-colors"
-                  >
-                    Start Nutrition Assessment →
-                  </Link>
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <Link
+                      href="/grocery"
+                      className="inline-flex items-center gap-1.5 px-5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-xs transition-colors"
+                    >
+                      🛒 Add &amp; Manage Groceries →
+                    </Link>
+                  </div>
                 </div>
               ) : (
                 <div className="mt-6 border-2 border-dashed border-slate-200 rounded-lg p-10 text-center">

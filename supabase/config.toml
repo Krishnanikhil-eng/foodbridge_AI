@@ -1,0 +1,10 @@
+# FoodBridge AI - Supabase CLI Configuration
+# Remote project ref: upcemxsmgmheisldunao
+project_id = "foodbridge-ai"
+
+[db]
+major_version = 15
+
+[db.migrations]
+enabled = true
+schema_paths = []
